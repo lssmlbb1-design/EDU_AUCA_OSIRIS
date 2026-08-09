@@ -1,0 +1,12 @@
+pipeline:
+  extract: {enabled: true}
+  normalize: {enabled: true}
+  extract_topics: {enabled: true}
+  syllabus_context: {enabled: true}
+  summarize: {enabled: true}
+  generate_note: {enabled: true}
+  dedup_check: {enabled: true}
+  generate_anki: {enabled: true}
+  link_notes: {enabled: true}
+  versioning: {enabled: true}
+  write_outputs: {enabled: true}

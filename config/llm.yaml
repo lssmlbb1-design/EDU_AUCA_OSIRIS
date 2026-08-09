@@ -1,0 +1,5 @@
+llm:
+  provider: mock
+  model: mock
+  timeout: 60
+  retries: 2

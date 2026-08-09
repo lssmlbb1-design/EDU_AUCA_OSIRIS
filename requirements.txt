@@ -1,0 +1,12 @@
+pydantic>=2.8,<3
+pydantic-settings>=2.4,<3
+PyYAML>=6.0,<7
+pypdf>=5,<6
+genanki>=0.13,<1
+python-docx>=1,<2
+python-telegram-bot[job-queue]>=22,<23
+google-auth>=2,<3
+google-auth-oauthlib>=1,<2
+google-api-python-client>=2,<3
+pytest>=8,<9
+pytest-asyncio>=0.24,<1
